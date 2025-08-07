@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header{
+    width: 100%;
+    /* background-color: rgb(194, 23, 23); */
+height: 40px;
+}
+.container{
+    padding: 10px 0 10 0;
+    width: 80%;
+    /* background-color: yellow; */
+    display: flex;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+    height: 40px;
+    margin: auto;
+}
+
+.Menu{
+    width: 40%;
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    /* background-color: brown; */
+
+}
+.Menu li a{
+    text-decoration: none;
+    color:#A5A5A5 ;
+   
+
+}
+.container #logo{
+    font-size: 25px;
+    padding: 10px 0 10px 0;
+    text-decoration: none;
+    color: #171717bb;
+    font-family: sans-serif;
+}
+.main-avta{
+    background-color:#f3f3f0;
+    height: 300px;
+    width: 100%;
+
+}
+.avata-container{
+    /* background-color: yellow; */
+    height: 300px;
+    width: 60%;
+    margin: auto;
+}
+.main-left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
+.main-left p{
+    font-size: 40px;
+    font-family: sans-serif;
+}
+.about-me{
+    width: 60%;
+    
+    margin: auto;
+  margin-top: 20px;
+}
+.herder-litle{
+    display: flex;
+    justify-content: center;
+
+}
+
+.about-me .Groudme p{
+ 
+  padding: 30px;
+  font-size: 20px;
+  font-family: serif;
+
+}
+.about-me.about-me{
+padding:30px;
+   font-size: 20px;
+  font-family: serif;
+    
+}
+.about-me .groudone h3{
+    display: flex;
+    justify-content: center;
+   
+}
+.about-me h4{
+    display: flex;
+    justify-content: center;
+
+}
+.Menu .button{
+    
+}
